@@ -1,6 +1,6 @@
 name: kw_amap_base
 description: 高德开放平台 Flutter 基础依赖库，升级自 amap_flutter_base 3.0.0.
-version: 3.0.0
+version: 0.0.1
 homepage: https://lbs.amap.com/
 repository: https://github.com/zhaofawu/kw_amap_base
 issue_tracker: https://github.com/zhaofawu/kw_amap_base/issues
